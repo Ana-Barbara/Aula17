@@ -1,0 +1,27 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle, #FF4C4C, #FF66B2, #FF7F50);
+  color: #fff;
+}
+#root {
+  padding: 2rem;
+  text-align: center;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+table th, table td {
+  border: 1px solid #fff;
+  padding: 0.8rem;
+  border-radius: 8px;
+}
+table th {
+  background: rgba(255,255,255,0.2);
+}
+table tr:hover {
+  background: rgba(255,255,255,0.1);
+}
